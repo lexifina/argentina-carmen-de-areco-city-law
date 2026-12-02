@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/carmen-de-areco/acts",
+ "path": "argentina/buenos-aires/carmen-de-areco/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Carmen de Areco (SIBOM)",
+ "name": "Carmen de Areco",
+ "code": "AR-B-CARMEN-DE-ARECO",
+ "language": "es",
+ "coverage": "1 acts, 1 dated versions from 2025-04-18 to 2025-04-18; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-04-18",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Boletín Oficial Municipal de Carmen de Areco (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
