@@ -14,7 +14,7 @@ The text is in Spanish, exactly as the source prints it.
 
 | Folder | Ordinance | History |
 | --- | --- | --- |
-| `ordenanza-3282-2025/` | Ordenanza 3282/2025: Promulgase la Ordenanza Nº 3282 /2025, sancionada por el Honorable Concejo Deliberante de Carmen de Areco con fecha 06/01/2025 | in force 18 April 2025 |
+| `ordenanza/2025/3282/` | Ordenanza 3282/2025: Promulgase la Ordenanza Nº 3282 /2025, sancionada por el Honorable Concejo Deliberante de Carmen de Areco con fecha 06/01/2025 | in force 18 April 2025 |
 
 ## Source
 
